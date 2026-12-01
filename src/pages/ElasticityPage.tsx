@@ -720,7 +720,7 @@ export default function ElasticityPage({ onNavigate }: Props) {
           <p className="text-navy-700 leading-relaxed mb-6 max-w-3xl">
             Goods can be categorised into <strong>Normal Goods</strong> and <strong>Inferior Goods</strong>,
             depending on how demand responds to a change in income
-            <span className="text-navy-400">(Mankiw &amp; Taylor, 2020, p. 61)</span>.
+            <span className="text-navy-400"> (Mankiw &amp; Taylor, 2020, p. 61)</span>.
           </p>
 
           <div className="grid md:grid-cols-2 gap-6">
@@ -752,7 +752,7 @@ export default function ElasticityPage({ onNavigate }: Props) {
               <p className="text-sm text-navy-700 leading-relaxed mb-4">
                 Products or services for which quantity demanded <strong>decreases</strong> as
                 customers' income rises — consumers move to higher-quality products they can now afford
-                <span className="text-navy-400">(Mankiw &amp; Taylor, 2020, p. 61)</span>.
+                <span className="text-navy-400"> (Mankiw &amp; Taylor, 2020, p. 61)</span>.
               </p>
               <div className="rounded-lg bg-supply-500/10 px-4 py-3">
                 <p className="text-xs font-bold text-supply-600 uppercase tracking-wider mb-1 flex items-center gap-1.5">
