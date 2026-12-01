@@ -782,10 +782,10 @@ export default function ElasticityPage({ onNavigate }: Props) {
           Elasticity measures how responsive buyers are to price. When |E| &gt; 1 demand is elastic
           (e.g. a mediocre coffee) and when |E| &lt; 1 demand is inelastic
           (e.g. life-saving medicine) assuming other factors remain constant
-          <span className="text-navy-400">(Mankiw &amp; Taylor, 2020, pp. 54-55)</span>. Substitutes, necessity, market
+          <span className="text-navy-400"> (Mankiw &amp; Taylor, 2020, pp. 54-55)</span>. Substitutes, necessity, market
           definition, and time horizon all all affect elasticity
-          <span className="text-navy-400">(Mankiw &amp; Taylor, 2020, p. 54)</span>. Meanwhile, change in income also influences demand. Income elasticity measures how changes in income affect quantity demanded in a market. Based on this relationship, goods can be classified as either normal or inferior
-          <span className="text-navy-400">(Mankiw &amp; Taylor, 2020, p. 61)</span>.
+          <span className="text-navy-400"> (Mankiw &amp; Taylor, 2020, p. 54)</span>. Meanwhile, change in income also influences demand. Income elasticity measures how changes in income affect quantity demanded in a market. Based on this relationship, goods can be classified as either normal or inferior
+          <span className="text-navy-400"> (Mankiw &amp; Taylor, 2020, p. 61)</span>.
         </KeyTakeaway>
 
         {/* References */}
